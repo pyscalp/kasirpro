@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-background">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan - KasirPRO</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body class="flex h-full">
+    <div id="app-shell" class="flex w-full">
+        <!-- Sidebar will be injected by JS -->
+        <main class="flex-1 p-4 md:p-8 overflow-y-auto">
+            <header class="flex justify-between items-center mb-8">
+                <h1 class="text-3xl font-bold text-on-surface">Laporan Penjualan</h1>
+            </header>
+
+            <!-- Report Filters -->
+            <div class="bg-surface p-4 rounded-lg shadow mb-8 flex items-center gap-4">
+                <label for="start-date">Dari:</label>
+                <input type="date" id="start-date" class="border p-2 rounded-lg">
+                <label for="end-date">Sampai:</label>
+                <input type="date" id="end-date" class="border p-2 rounded-lg">
+                <button class="bg-primary text-white px-4 py-2 rounded-lg font-semibold hover:bg-primary-focus">Filter</button>
+            </div>
+
+            <!-- Sales Report Table -->
+            <div class="bg-surface p-6 rounded-lg shadow">
+                <h2 class="text-xl font-bold text-on-surface mb-4">Detail Laporan</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead>
+                            <tr class="border-b">
+                                <th class="p-2">Tanggal</th>
+                                <th class="p-2">ID Transaksi</th>
+                                <th class="p-2">Produk</th>
+                                <th class="p-2">Jumlah</th>
+                                <th class="p-2">Total Omset</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="p-2">10 Agu 2025</td>
+                                <td class="p-2">TRX-00123</td>
+                                <td class="p-2">Kopi Susu, Croissant</td>
+                                <td class="p-2">2</td>
+                                <td class="p-2">Rp 55.000</td>
+                            </tr>
+                            <!-- more rows -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

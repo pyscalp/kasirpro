@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-background">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasir - KasirPRO</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body class="flex h-full">
+    <div id="app-shell" class="flex w-full">
+        <!-- Sidebar will be injected by JS -->
+        <main class="flex-1 flex overflow-hidden">
+            <!-- Product Grid -->
+            <div class="w-3/5 p-4 overflow-y-auto">
+                <input type="search" placeholder="Cari produk..." class="w-full p-3 mb-4 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <!-- Product Card -->
+                    <div class="bg-surface rounded-lg shadow cursor-pointer hover:ring-2 hover:ring-primary">
+                        <img src="/images/product-placeholder.svg" alt="Product" class="rounded-t-lg object-cover h-32 w-full">
+                        <div class="p-3">
+                            <h3 class="font-bold text-on-surface">Kopi Susu</h3>
+                            <p class="text-secondary">Rp 18.000</p>
+                        </div>
+                    </div>
+                    <!-- more products -->
+                </div>
+            </div>
+
+            <!-- Cart/Receipt -->
+            <aside class="w-2/5 bg-surface p-4 flex flex-col shadow-lg">
+                <h2 class="text-2xl font-bold text-on-surface mb-4">Pesanan</h2>
+                <div class="flex-1 overflow-y-auto -mx-4 px-4">
+                    <!-- Cart Item -->
+                    <div class="flex justify-between items-center mb-3">
+                        <div>
+                            <p class="font-bold">Kopi Susu</p>
+                            <p class="text-sm text-secondary">Rp 18.000</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button class="w-6 h-6 bg-gray-200 rounded-full">-</button>
+                            <span>1</span>
+                            <button class="w-6 h-6 bg-gray-200 rounded-full">+</button>
+                        </div>
+                        <p class="font-bold">Rp 18.000</p>
+                    </div>
+                    <!-- more items -->
+                </div>
+                <div class="border-t pt-4 mt-4">
+                    <div class="flex justify-between mb-2">
+                        <span class="text-secondary">Subtotal</span>
+                        <span class="font-bold">Rp 18.000</span>
+                    </div>
+                    <div class="flex justify-between mb-2">
+                        <span class="text-secondary">Pajak (10%)</span>
+                        <span class="font-bold">Rp 1.800</span>
+                    </div>
+                    <div class="flex justify-between text-xl font-bold mb-4">
+                        <span>Total</span>
+                        <span>Rp 19.800</span>
+                    </div>
+                    <button class="w-full bg-primary text-white py-3 rounded-lg font-bold text-lg hover:bg-primary-focus">Bayar</button>
+                </div>
+            </aside>
+        </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
